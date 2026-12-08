@@ -1,0 +1,98 @@
+[package]
+name = "robinhood_engine"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "graph"
+path = "src/main.rs"
+
+[[bin]]
+name = "census"
+path = "src/census.rs"
+
+[dependencies]
+rayon-core = "1.13"
+flate2 = "1"
+serde = {version="1",features=["derive"]}
+alloy-primitives = { version = "1", features = ["serde", "asm-keccak", "keccak-cache-global", "keccak-cache-stats"] }
+revm = { version = "43", default-features = false, features = ["std", "secp256k1", "optional_balance_check", "optional_block_gas_limit", "optional_eip3607", "optional_no_base_fee", "optional_fee_charge", "optional_eip7623"] }
+libc = "0.2"
+brotli = "9"
+algebra = { path = "ports/algebra" }
+grid = { path = "ports/grid" }
+balancer-v3 = { path = "ports/balancer-v3" }
+dfx = { path = "ports/dfx" }
+v4h-flaunch = { path = "ports/v4h-flaunch" }
+v4h-clanker = { path = "ports/v4h-clanker" }
+v4h-eulerswap = { path = "ports/v4h-eulerswap" }
+v4h-omnihook = { path = "ports/v4h-omnihook" }
+v4h-satsfun = { path = "ports/v4h-satsfun" }
+v4h-wraith = { path = "ports/v4h-wraith" }
+v4h-multistock = { path = "ports/v4h-multistock" }
+v4h-equo = { path = "ports/v4h-equo" }
+v4h-mynew = { path = "ports/v4h-mynew" }
+v4h-heptad = { path = "ports/v4h-heptad" }
+v4h-arby = { path = "ports/v4h-arby" }
+v4h-erc4626w = { path = "ports/v4h-erc4626w" }
+v4h-take = { path = "ports/v4h-take" }
+v4h-pons = { path = "ports/v4h-pons" }
+clpools = { path = "ports/clpools" }
+v3flat = { path = "ports/v3flat" }
+v2odd = { path = "ports/v2odd" }
+v2pairs2 = { path = "ports/v2pairs2" }
+v4h-ravenhood = { path = "ports/v4h-ravenhood" }
+v4h-coinbarrel = { path = "ports/v4h-coinbarrel" }
+v4h-binhook = { path = "ports/v4h-binhook" }
+v4h-stonk = { path = "ports/v4h-stonk" }
+v4h-irl = { path = "ports/v4h-irl" }
+v4h-ziacreator = { path = "ports/v4h-ziacreator" }
+v4h-qsimple = { path = "ports/v4h-qsimple" }
+v4h-pangea = { path = "ports/v4h-pangea" }
+v4h-5afd41ec = { path = "ports/v4h-5afd41ec" }
+v4h-2dbe141b = { path = "ports/v4h-2dbe141b" }
+v4h-896ef4e0 = { path = "ports/v4h-896ef4e0" }
+v4h-41bf1023 = { path = "ports/v4h-41bf1023" }
+v4h-8aaee3e7 = { path = "ports/v4h-8aaee3e7" }
+v2tax-ae92bfb3 = { path = "ports/v2tax-ae92bfb3" }
+tokrules = { path = "ports/tokrules" }
+tokrules2 = { path = "ports/tokrules2" }
+brownfi = { path = "ports/brownfi" }
+v4h-73036032 = { path = "ports/v4h-73036032" }
+v4h-incomemarket = { path = "ports/v4h-incomemarket" }
+deltaswap = { path = "ports/deltaswap" }
+v4h-doppler = { path = "ports/v4h-doppler" }
+v2 = { path = "ports/v2" }
+curve-stable = { path = "ports/curve-stable" }
+curve-crypto = { path = "ports/curve-crypto" }
+lb = { path = "ports/lb" }
+balancer-v2 = { path = "ports/balancer-v2" }
+woofi = { path = "ports/woofi" }
+maverick = { path = "ports/maverick" }
+dodo = { path = "ports/dodo" }
+llamma = { path = "ports/llamma" }
+izi = { path = "ports/izi" }
+metric = { path = "ports/metric" }
+psm3 = { path = "ports/psm3" }
+shark = { path = "ports/shark" }
+well = { path = "ports/well" }
+kyber = { path = "ports/kyber" }
+v4hooks = { path = "ports/v4hooks" }
+v3forks = { path = "ports/v3forks" }
+fluid = { path = "ports/fluid" }
+trident = { path = "ports/trident" }
+wombat = { path = "ports/wombat" }
+ekubo = { path = "ports/ekubo" }
+pcsinf = { path = "ports/pcsinf" }
+virtu = { path = "ports/virtu" }
+serde_json = "1"
+k256 = { version = "0.13", features = ["ecdsa"] }
+ureq = { version = "2", features = ["json"] }
+tungstenite = { version = "0.26", features = ["rustls-tls-webpki-roots"] }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "unwind"
+debug = 1

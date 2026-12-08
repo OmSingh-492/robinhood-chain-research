@@ -1,0 +1,2 @@
+hypersync==1.2.1
+pycryptodome==3.23.0

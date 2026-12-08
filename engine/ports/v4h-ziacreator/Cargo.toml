@@ -1,0 +1,10 @@
+[package]
+name = "v4h-ziacreator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+alloy-primitives = "1"
+
+[dev-dependencies]
+serde_json = "1"

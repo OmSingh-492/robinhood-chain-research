@@ -1,0 +1,12 @@
+[package]
+name = "v2pairs2"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+
+[dependencies]
+alloy-primitives = "1"
+
+[dev-dependencies]
+serde_json = "1"

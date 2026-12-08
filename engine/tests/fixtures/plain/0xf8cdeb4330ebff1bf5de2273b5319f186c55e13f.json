@@ -1,0 +1,85 @@
+{
+ "pool": "0xf8cdeb4330ebff1bf5de2273b5319f186c55e13f",
+ "protocol": "pancakeswap_v2",
+ "block": 122310674,
+ "timestamp": 1795532284,
+ "tokens": [
+  "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+  "0x310cf3ad845e644b6a5ab9578c3fd2ed904b874a"
+ ],
+ "slot": 8,
+ "fee": [
+  25,
+  10000
+ ],
+ "balances": [
+  "44700000000000000",
+  "33612880455790658980521336"
+ ],
+ "cases": [
+  {
+   "dir": "01",
+   "x": "447000000000",
+   "word": "0x6a6faeaa0000001bcdcde6932c69dfb9a578000000000000009ece01b22f0a00",
+   "y": "335288490928724096548",
+   "fills_y": true,
+   "fills_y1": false
+  },
+  {
+   "dir": "01",
+   "x": "4470000000000",
+   "word": "0x6a6faeaa0000001bcdcde6932c69dfb9a578000000000000009eca5904b2a400",
+   "y": "3352885663686534154940",
+   "fills_y": true,
+   "fills_y1": false
+  },
+  {
+   "dir": "01",
+   "x": "44700000000000",
+   "word": "0x6a6faeaa0000001bcdcde6932c69dfb9a578000000000000009ea5c23dd6a800",
+   "y": "33528932076981374786506",
+   "fills_y": true,
+   "fills_y1": false
+  },
+  {
+   "dir": "01",
+   "x": "447000000000000",
+   "word": "0x6a6faeaa0000001bcdcde6932c69dfb9a578000000000000009d37de793ed000",
+   "y": "335296864968136026731368",
+   "fills_y": true,
+   "fills_y1": false
+  },
+  {
+   "dir": "10",
+   "x": "336128804557906640896",
+   "word": "0x6a6faeaa0000001bcdbbadd9c58e0cffa578000000000000009ece69c575c000",
+   "y": "445882511147",
+   "fills_y": true,
+   "fills_y1": false
+  },
+  {
+   "dir": "10",
+   "x": "3361288045579066146816",
+   "word": "0x6a6faeaa0000001bcd17af5527d3a479a578000000000000009ece69c575c000",
+   "y": "4458826114706",
+   "fills_y": true,
+   "fills_y1": false
+  },
+  {
+   "dir": "10",
+   "x": "33612880455790661468160",
+   "word": "0x6a6faeaa0000001bc6afbe26fe8b8f39a578000000000000009ece69c575c000",
+   "y": "44588361470903",
+   "fills_y": true,
+   "fills_y1": false
+  },
+  {
+   "dir": "10",
+   "x": "336128804557906597904384",
+   "word": "0x6a6faeaa0000001b86a0525961babbb9a578000000000000009ece69c575c000",
+   "y": "445893647341183",
+   "fills_y": true,
+   "fills_y1": false
+  }
+ ]
+}

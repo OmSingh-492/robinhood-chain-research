@@ -1,0 +1,13 @@
+[package]
+name = "v4h-erc4626w"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+alloy-primitives = "1"
+
+[dev-dependencies]
+serde_json = "1"
+ureq = { version = "2", features = ["json"] }
+v4h-omnihook = { path = "../v4h-omnihook" }
+v4h-mynew = { path = "../v4h-mynew" }

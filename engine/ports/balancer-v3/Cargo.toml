@@ -1,0 +1,15 @@
+[package]
+name = "balancer-v3"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+alloy-primitives = "1"
+balancer-v2 = { path = "../balancer-v2" }
+
+[dev-dependencies]
+serde_json = "1"
+ureq = { version = "2", features = ["json"] }
+
+[profile.release]
+opt-level = 3
